@@ -1,5 +1,9 @@
 # 实验二：Android 网络访问与 Git 个人仓库
 
+**Android · Kotlin · Gradle**
+
+[实验目标](#实验目标) · [运行方式](#运行方式) · [接口地址说明](#接口地址说明)
+
 ## 实验目标
 * 掌握 Android 基础网络权限 (`INTERNET`) 的配置方法。
 * 理解 Android 9+ 系统对明文 HTTP 流量的限制，并学会通过网络安全配置文件 (`network_security_config.xml`) 进行按域名放行。
